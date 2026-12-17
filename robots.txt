@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+# Start With Less — landing page
